@@ -1,6 +1,6 @@
 # sphinx-persistence example book
 
-This book shows what the [sphinx-persistence](https://github.com/omarkammouh/sphinx-persistence) extension does in a real TeachBooks book. The extension saves a reader's work in their own browser, so their answers, code and progress are still there when they come back.
+This book shows what the [sphinx-persistence](https://github.com/TeachBooks/sphinx-persistence) extension does in a real TeachBooks book. The extension saves a reader's work in their own browser, so their answers, code and progress are still there when they come back.
 
 Read the book online: <https://omarkammouh.github.io/sphinx-persistence-example/main/>
 
@@ -10,12 +10,12 @@ Each page shows one feature of the extension and tells the reader what to try.
 
 - Saving form fields, live code, quiz answers and hand-made HTML activities.
 - Export, Import and Reset in a menu behind a progress icon in the page header.
-- The progress controls: a checkbox at the end of each page, circles in the sidebar that readers click to mark a page as done, "Mark as done" and "Reset" after each learning activity, and checkboxes on the parts of a long page.
+- The progress controls: a checkbox at the end of each page, circles in the sidebar that readers click to mark a page as done, "Mark as done" and "Reset" after each learning activity, and checkboxes that the author types in the text.
 - A small picture of each button and checkbox next to the text that explains it.
 - Every setting, with switches on the Settings page that let a reader turn the progress controls on and off in their own browser.
 - The limitations of the extension.
 
-To add the extension to your own book, follow the [README of the extension](https://github.com/omarkammouh/sphinx-persistence#installation).
+To add the extension to your own book, follow the [README of the extension](https://github.com/TeachBooks/sphinx-persistence#installation).
 
 ## Files in this repository
 
@@ -39,7 +39,7 @@ Then open `book/_build/html/index.html` in your browser. Live code needs the boo
 
 ## Contribute
 
-Found a problem in the book or in the extension? Open an issue in the [extension's repository](https://github.com/omarkammouh/sphinx-persistence/issues). You can also fork this repository and open a pull request.
+Found a problem in the book or in the extension? Open an issue in the [extension's repository](https://github.com/TeachBooks/sphinx-persistence/issues). You can also fork this repository and open a pull request.
 
 ## Licence
 

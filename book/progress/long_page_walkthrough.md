@@ -1,29 +1,37 @@
-# A long page with parts
+# Checkboxes in the text
 
-Some pages are long walkthroughs with numbered parts. A reader may need several sessions to finish such a page. The extension can add a "Mark as done" checkbox at the end of each numbered part, so the reader can see how far they got.
+You can put a checkbox anywhere in your text. This helps on a long page, because a reader may need several sessions to finish it. With a checkbox at the end of each part, the reader can see how far they got.
 
-This setting is off by default. You turn it on for chosen pages with a pattern that matches their web address. This book uses the pattern `"long_page"`, so it applies only to this page:
+Type the checkbox where you want it, in a Markdown page or in a Markdown cell of a notebook:
 
-```yaml
-sphinx:
-  config:
-    persistence_part_heading_pages: "long_page"
+```md
+Install Mesa {checkmark}`Installed` before you continue.
+
+{checkmark}`Mark 1.1 as done <1-1>`
 ```
 
-The pattern is a JavaScript regular expression. For example, `"chapter_3|chapter_4"` matches every page in two folders with those names. A part is a second-level heading that starts with a number such as `1.1` or `2.3.1`.
+The text in front of `<` is the label that the reader sees. The name between `<` and `>` is optional. The extension saves the tick under this name, so you can change the label later and readers keep their tick. Every checkbox on a page needs its own name. You do not have to turn on a setting for this.
 
 ## 1.1 Set up the model
 
-In this part you would create the model and its agents. Scroll down to the end of this part. You see a "Mark as done" checkbox <span class="pe-pill"><span class="pe-box"></span>Mark as done</span> before the next heading starts.
+Install Mesa {checkmark}`Installed` before you continue. This checkbox sits inside a sentence.
+
+In this part you would then create the model and its agents. The checkbox below belongs to the whole part.
+
+{checkmark}`Mark 1.1 as done <1-1>`
 
 ## 1.2 Run the model
 
 In this part you would run the model for a number of steps. Tick the checkbox at the end of this part, and then reload the page. The tick is still there.
 
+{checkmark}`Mark 1.2 as done <1-2>`
+
 ## 1.3 Look at the results
 
-In this part you would plot the results and explain them. The checkbox for this part is the last one before the "Mark this section as complete" checkbox of the whole page.
+In this part you would plot the results and explain them. The checkbox below is the last one before the "Mark this section as complete" checkbox of the whole page.
+
+{checkmark}`Mark 1.3 as done <1-3>`
 
 ## Things to remember
 
-This heading has no number, so it does not get a checkbox of its own.
+This part does not have a checkbox, because the author did not type one here.

@@ -14,7 +14,7 @@ sphinx:
   extra_extensions:
     - jupyterbook_patches                            # TeachBooks fixes for Jupyter Book, such as live-code scripts that load twice (https://github.com/TeachBooks/JupyterBook-Patches)
     - teachbooks_questions                           # Quiz questions (https://github.com/TeachBooks/TeachBooks-Questions)
-    - sphinx_persistence                             # The extension this book shows (https://github.com/omarkammouh/sphinx-persistence)
+    - sphinx_persistence                             # The extension this book shows (https://github.com/TeachBooks/sphinx-persistence)
   local_extensions:
     persistence_demo: _ext/                          # Lets readers of this book try the settings on the Settings page; not needed in your own book
     dedupe_inline_scripts: _ext/                     # Removes repeated inline live-code scripts (a TeachBooks issue, not part of sphinx-persistence)
@@ -50,12 +50,11 @@ sphinx:
       - deflist
       - dollarmath
       - html_image
-    # --- sphinx-persistence (https://github.com/omarkammouh/sphinx-persistence) ---
+    # --- sphinx-persistence (https://github.com/TeachBooks/sphinx-persistence) ---
     # Saving and the Export, Import and Reset menu are on by default, so they need no line here.
     # The progress controls are off by default. This book turns all of them on to show them.
     persistence_page_checkbox: true                  # "Mark this section as complete" at the end of every page
     persistence_sidebar_ticks: true                  # Circle next to every page in the left sidebar; readers click it to mark the page as done
     persistence_activity_checkboxes: true            # "Mark as done" after every learning activity
     persistence_activity_reset: true                 # "Reset" button after every learning activity written in HTML
-    persistence_part_heading_pages: "long_page"      # Pages whose address contains "long_page" get a checkbox per numbered part
     persistence_book_id: "sphinx-persistence-example" # Name stored in exported files, so an import from another book shows a warning

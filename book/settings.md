@@ -13,12 +13,11 @@ This book is built with every progress control turned on. With the switches belo
   <p><label><input type="checkbox" data-demo="sidebarTicks"> Circles in the left sidebar that readers click to mark a page as done (<code>persistence_sidebar_ticks</code>)</label></p>
   <p><label><input type="checkbox" data-demo="activityCheckboxes"> "Mark as done" after every learning activity (<code>persistence_activity_checkboxes</code>)</label></p>
   <p><label><input type="checkbox" data-demo="activityReset"> "Reset" after every learning activity (<code>persistence_activity_reset</code>)</label></p>
-  <p><label><input type="checkbox" data-demo="partHeadingPages"> Checkboxes on the parts of a long page (<code>persistence_part_heading_pages</code>)</label></p>
   <p>
     <button type="button" id="demo-apply">Apply and reload</button>
     <button type="button" id="demo-restore">Use the book's settings</button>
   </p>
-  <p>After you apply, open <a href="progress/activities.html">Learning activities</a> or <a href="progress/long_page_walkthrough.html">A long page with parts</a> to see the effect.</p>
+  <p>After you apply, open <a href="progress/activities.html">Learning activities</a> to see the effect.</p>
 </div>
 <script>
   (function () {
@@ -27,15 +26,13 @@ This book is built with every progress control turned on. With the switches belo
     if (!demo) return;
     var boxes = document.querySelectorAll('[data-demo]');
     boxes.forEach(function (box) {
-      var value = cfg[box.dataset.demo];
-      box.checked = typeof value === 'string' ? value.length > 0 : value === true;
+      box.checked = cfg[box.dataset.demo] === true;
     });
     document.getElementById('demo-apply').addEventListener('click', function () {
       var choice = {};
       boxes.forEach(function (box) {
         var name = box.dataset.demo;
-        if (name === 'partHeadingPages') choice[name] = box.checked ? (demo.built[name] || 'long_page') : '';
-        else choice[name] = box.checked;
+        choice[name] = box.checked;
       });
       try { localStorage.setItem(demo.key, JSON.stringify(choice)); } catch (e) {}
       window.location.reload();
@@ -63,10 +60,9 @@ The table lists every setting. Saving and the menu with Export, Import and Reset
 | `persistence_sidebar_ticks` | `false` | Adds a circle next to every page in the sidebar. The reader clicks it to mark the page as done, and it shows a tick when the page is done. |
 | `persistence_activity_checkboxes` | `false` | Adds a "Mark as done" checkbox after every learning activity. |
 | `persistence_activity_reset` | `false` | Adds a "Reset" button after every learning activity written in HTML. |
-| `persistence_part_heading_pages` | `""` | Adds a "Mark as done" checkbox after numbered part headings on pages whose address matches this pattern. |
 | `persistence_book_id` | `""` | Gives your book a name. When a reader imports a file from a different book, they see a warning. |
 
-Saving form fields has no setting, because the other parts build on it. To keep one field out of saving, see [Form fields](saving/form_fields.md).
+Saving form fields has no setting, because the other parts build on it. To keep one field out of saving, see [Form fields](saving/form_fields.md). Checkboxes that you type in the text also work without a setting, see [Checkboxes in the text](progress/long_page_walkthrough.md).
 
 ## The settings of this book
 
@@ -81,6 +77,5 @@ sphinx:
     persistence_sidebar_ticks: true
     persistence_activity_checkboxes: true
     persistence_activity_reset: true
-    persistence_part_heading_pages: "long_page"
     persistence_book_id: "sphinx-persistence-example"
 ```

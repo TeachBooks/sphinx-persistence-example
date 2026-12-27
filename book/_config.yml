@@ -55,6 +55,7 @@ sphinx:
     # The progress controls are off by default. This book turns all of them on to show them.
     persistence_page_checkbox: true                  # "Mark this section as complete" at the end of every page
     persistence_sidebar_ticks: true                  # Circle next to every page in the left sidebar; readers click it to mark the page as done
+    persistence_sidebar_exclude: ["credits"]         # Pages without a circle and without "Mark this section as complete"
     persistence_activity_checkboxes: true            # "Mark as done" after every learning activity
     persistence_activity_reset: true                 # "Reset" button after every learning activity written in HTML
     persistence_book_id: "sphinx-persistence-example" # Name stored in exported files, so an import from another book shows a warning

@@ -58,6 +58,7 @@ The table lists every setting. Saving and the menu with Export, Import and Reset
 | `persistence_toolbar` | `true` | Shows a menu with Export, Import and Reset behind a progress icon in the page header. |
 | `persistence_page_checkbox` | `false` | Adds a "Mark this section as complete" checkbox at the end of every page. |
 | `persistence_sidebar_ticks` | `false` | Adds a circle next to every page in the sidebar. The reader clicks it to mark the page as done, and it shows a tick when the page is done. |
+| `persistence_sidebar_exclude` | `[]` | Lists the pages that do not get a circle in the sidebar or a checkbox at the end of the page. |
 | `persistence_activity_checkboxes` | `false` | Adds a "Mark as done" checkbox after every learning activity. |
 | `persistence_activity_reset` | `false` | Adds a "Reset" button after every learning activity written in HTML. |
 | `persistence_book_id` | `""` | Gives your book a name. When a reader imports a file from a different book, they see a warning. |
@@ -75,6 +76,7 @@ sphinx:
   config:
     persistence_page_checkbox: true
     persistence_sidebar_ticks: true
+    persistence_sidebar_exclude: ["credits"]
     persistence_activity_checkboxes: true
     persistence_activity_reset: true
     persistence_book_id: "sphinx-persistence-example"

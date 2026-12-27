@@ -26,6 +26,16 @@ sphinx:
 
 The circles work without the checkbox at the end of the page. When both are on, they stay in step: ticking one also ticks the other.
 
+## Leave a page out
+
+To leave out pages such as the credits, list them in `persistence_sidebar_exclude`. In this book, the [Credits](../credits.md) page does not have a circle or a checkbox at the end.
+
+```yaml
+sphinx:
+  config:
+    persistence_sidebar_exclude: ["credits"]
+```
+
 ## Try it
 
 1. Scroll to the end of this page and tick "Mark this section as complete". The circle next to "Page checkbox and sidebar circles" in the left sidebar turns into a tick.
